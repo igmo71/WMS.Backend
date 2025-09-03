@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" Version="1.14.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="9.0.6" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.6" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.6" />
+    <PackageReference Include="SerilogTracing.Expressions" Version="2.3.1" />
+    <PackageReference Include="SerilogTracing.Instrumentation.AspNetCore" Version="2.3.1" />
+    <PackageReference Include="SerilogTracing.Instrumentation.SqlClient" Version="2.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WMS.Backend.Common\WMS.Backend.Common.csproj" />
+    <ProjectReference Include="..\WMS.Backend.Domain\WMS.Backend.Domain.csproj" />
+    <ProjectReference Include="..\WMS.Shared\WMS.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
